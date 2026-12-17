@@ -1,5 +1,3 @@
-# DELOSGP.html
-DELO SGP Office employee in/out status
 <!DOCTYPE html>
 <html lang="en">
 <head>
